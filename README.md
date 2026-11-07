@@ -84,8 +84,6 @@ persona-website/
 │   └── workflows/
 │       ├── ci.yml          # GitHub Actions Continuous Integration (Build Verification)
 │       └── deploy.yml      # GitHub Actions Continuous Deployment (GitHub Pages)
-├── .circleci/
-│   └── config.yml          # CircleCI Automated Pipeline Configuration
 └── src/
     ├── css/
     │   └── main.css        # Core Design System, CSS Variables, & IDE Styling
@@ -110,7 +108,7 @@ This application leverages **[Vite.js](https://vitejs.dev/)** as a fast, modern 
 
 ## 🔄 CI/CD & Pipeline Automation
 
-The repository features automated Continuous Integration (CI) and Continuous Deployment (CD) workflows across both **GitHub Actions** and **CircleCI**:
+The repository features automated Continuous Integration (CI) and Continuous Deployment (CD) workflows powered by **GitHub Actions**:
 
 ### 🛠️ 1. Continuous Integration (`.github/workflows/ci.yml`)
 - **Trigger**: Every `push` or `pull_request` targeting the `main` branch, plus manual `workflow_dispatch`.
@@ -126,11 +124,6 @@ The repository features automated Continuous Integration (CI) and Continuous Dep
   1. Compiles production assets (`dist/`) via Node 20.
   2. Bundles the output into a GitHub Pages artifact using `actions/upload-pages-artifact@v3`.
   3. Deploys the static bundle automatically to the live site hosting environment using `actions/deploy-pages@v4`.
-
-### ⭕ 3. CircleCI Pipeline Integration (`.circleci/config.yml`)
-- **Environment**: CircleCI Node 20 Docker container (`cimg/node:20.18.0`).
-- **Optimization**: Caches `node_modules` keyed by `package-lock.json` hash to accelerate build speeds.
-- **Process**: Automates dependency installation (`npm ci`) and build validation (`npm run build`) for seamless cross-platform CI monitoring.
 
 ## 📜 License
 MIT License.
