@@ -1002,7 +1002,7 @@ section:nth-child(5) {
 }
 
 /* ==========================================================================
-   Upgrades: Metrics Dashboard, Academic Records, Hobbies Terminal
+   Upgrades: Metrics Dashboard, Academic Records
    ========================================================================== */
 
 /* Metrics Dashboard styling */
@@ -1103,44 +1103,4 @@ section:nth-child(5) {
     font-size: 0.9rem;
     color: var(--primary-color);
     opacity: 0.9;
-}
-
-/* Hobbies Terminal Styling */
-.hobbies-terminal {
-    background: #151515 !important;
-    font-family: 'Fira Code', 'Courier New', Courier, monospace;
-    padding: 1.5rem;
-    border-radius: 0 0 12px 12px;
-}
-[data-theme="light"] .hobbies-terminal {
-    background: #fafafa !important;
-    border-top: 1px solid #e0e0e0;
-}
-.hobbies-run-command {
-    color: #007acc;
-    margin-bottom: 1rem;
-    font-weight: bold;
-}
-.hobbies-output {
-    display: flex;
-    flex-direction: column;
-    gap: 0.75rem;
-    margin-bottom: 1rem;
-}
-.hobby-line {
-    display: flex;
-    align-items: flex-start;
-    gap: 0.5rem;
-    transition: transform 0.2s ease;
-}
-.hobby-line:hover {
-    transform: translateX(4px);
-}
-.hobby-tag {
-    color: #4ec9b0;
-    font-weight: bold;
-    flex-shrink: 0;
-}
-[data-theme="light"] .hobby-tag {
-    color: #098658;
 }
