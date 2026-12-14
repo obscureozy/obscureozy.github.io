@@ -1,21 +1,5 @@
 // src/js/scroll.js
 export function initScroll() {
-    // Smooth scroll for navigation
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function (e) {
-            e.preventDefault();
-            const targetId = this.getAttribute('href');
-            if (targetId && targetId !== '#') {
-                const targetElement = document.querySelector(targetId);
-                if (targetElement) {
-                    targetElement.scrollIntoView({
-                        behavior: 'smooth'
-                    });
-                }
-            }
-        });
-    });
-
     // Scroll to Top Button
     const scrollToTopButton = document.getElementById('scrollToTop');
     if (!scrollToTopButton) return;
